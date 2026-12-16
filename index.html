@@ -1,11 +1,126 @@
-<!-- ... existing code ... -->
-                    <!-- 第 3 桌 -->
-                    <div class="bg-rose-50/75 border border-rose-200 rounded-xl p-3.5 sm:p-4 space-y-2">
+<!DOCTYPE html>
+<html lang="zh-TW" class="text-[17px] sm:text-[18px]">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>苗栗兩天一夜行前手冊｜2026/12/19–12/20</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', 'Inter', sans-serif;
+            background-color: #f7f4ee;
+            color: #1c1917;
+            padding-bottom: 6.5rem;
+        }
+        .tab-panel { display: none; }
+        .tab-panel.active { display: block; animation: fadeIn 0.2s ease-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-200 selection:text-amber-950">
+
+    <!-- ==================== 頂部主視覺與倒數計時 ==================== -->
+    <header class="bg-gradient-to-br from-amber-900 via-amber-800 to-stone-900 text-white shadow-md">
+        <div class="max-w-5xl mx-auto px-4 py-5 sm:py-7 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-amber-500/25 border border-amber-300/40 text-amber-100 text-sm font-bold px-3 py-1 rounded-full">
+                    📅 2026/12/19 (六) － 12/20 (日)
+                </span>
+                <span id="countdown-badge" class="inline-flex items-center gap-1.5 bg-black/30 text-amber-200 text-sm font-bold px-3 py-1 rounded-full">
+                    ⏳ 計算倒數中...
+                </span>
+            </div>
+            <div>
+                <h1 class="text-2xl sm:text-3xl font-black tracking-tight">🏔️ 苗栗三義・卓蘭親子兩天一夜行前手冊</h1>
+                <p class="text-sm sm:text-base text-amber-100/90 mt-1">
+                    高雄出發（200 km / 約 2.5 小時）｜ 全團 10 戶家庭（21 大 9 小，共 30 位）
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 主要內容區 ==================== -->
+    <main class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-4 sm:pt-6 space-y-5">
+
+        <!-- ==================== PAGE 1：行程總覽 ==================== -->
+        <section id="tab-1" class="tab-panel active space-y-5">
+            <!-- 兩日行程快速總覽 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Day 1 卡片 -->
+                <div class="bg-[#fffdf9] rounded-2xl p-4 sm:p-5 shadow-sm border border-stone-200/90 space-y-3">
+                    <div class="flex items-center justify-between border-b border-stone-100 pb-2.5">
+                        <h2 class="text-lg sm:text-xl font-black text-amber-900">🚗 Day 1｜12/19 (六)</h2>
+                        <span class="text-sm font-bold bg-amber-100 text-amber-900 px-2.5 py-0.5 rounded-full">公館 ➔ 銅鑼 ➔ 三義</span>
+                    </div>
+                    <ul class="space-y-2.5 text-sm sm:text-base text-stone-800">
+                        <li class="flex gap-2.5"><span class="font-black text-amber-800 shrink-0">09:30</span><span>高雄出發（國道 1 號 / 3 號北上，中途可停清水或西湖服務區）</span></li>
+                        <li class="flex gap-2.5"><span class="font-black text-amber-800 shrink-0">12:30</span><span><strong>午餐：紅棗食府</strong>（公館紅棗特色料理・已訂位）</span></li>
+                        <li class="flex gap-2.5"><span class="font-black text-rose-700 shrink-0">13:45</span><span><strong>大補內彈珠汽水觀光工廠</strong>（⚠️ 13:45 固定準時開場，請準時抵達）</span></li>
+                        <li class="flex gap-2.5"><span class="font-black text-amber-800 shrink-0">15:30</span><span><strong>卓也小屋 Check-in ＆ 藍染 DIY 體驗</strong>（15:30–17:00）</span></li>
+                        <li class="flex gap-2.5"><span class="font-black text-amber-800 shrink-0">18:00</span><span><strong>晚餐：三義市區自由單點推薦</strong>（金榜麵館 / 賴新魁麵館 / 六角亭燒烤）</span></li>
+                    </ul>
+                </div>
+
+                <!-- Day 2 卡片 -->
+                <div class="bg-[#fffdf9] rounded-2xl p-4 sm:p-5 shadow-sm border border-stone-200/90 space-y-3">
+                    <div class="flex items-center justify-between border-b border-stone-100 pb-2.5">
+                        <h2 class="text-lg sm:text-xl font-black text-emerald-900">🚂 Day 2｜12/20 (日)</h2>
+                        <span class="text-sm font-bold bg-emerald-100 text-emerald-900 px-2.5 py-0.5 rounded-full">三義 ➔ 卓蘭 ➔ 高雄</span>
+                    </div>
+                    <ul class="space-y-2.5 text-sm sm:text-base text-stone-800">
+                        <li class="flex gap-2.5"><span class="font-black text-emerald-800 shrink-0">07:30</span><span>卓也小屋本館早餐 ＆ 整理行李退房（08:40 準時出發）</span></li>
+                        <li class="flex gap-2.5"><span class="font-black text-rose-700 shrink-0">09:30</span><span><strong>舊山線鐵道自行車 B 路線</strong>（龍騰站 ←→ 勝興站｜(B1) 09:30–10:50，09:00 前龍騰站報到）</span></li>
+                        <li class="flex gap-2.5"><span class="font-black text-emerald-800 shrink-0">11:30</span><span><strong>午餐：穎川美食館</strong>（三義百年三合院傳統客家料理・開 3 大圓桌）</span></li>
+                        <li class="flex gap-2.5"><span class="font-black text-emerald-800 shrink-0">14:00</span><span><strong>卓蘭觀光果園採草莓 ＆ 採買伴手禮</strong></span></li>
+                        <li class="flex gap-2.5"><span class="font-black text-emerald-800 shrink-0">16:00</span><span>快樂賦歸返回高雄（預計 18:30–19:00 抵達）</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 團體合菜分桌名單 -->
+            <div class="bg-[#fffdf9] rounded-2xl p-4 sm:p-6 shadow-sm border border-stone-200/90 space-y-4">
+                <div class="border-b border-stone-100 pb-3">
+                    <h2 class="text-lg sm:text-xl font-black text-stone-900">🍽️ 團體合菜三桌分配表（紅棗食府 / 穎川美食館）</h2>
+                    <p class="text-sm text-stone-600 mt-1">全團 30 位共開 3 大圓桌（每桌 10 位，阿雪家庭若有自理餐食可依現場調整）</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+                    <!-- 第 1 桌 -->
+                    <div class="bg-amber-50/75 border border-amber-200 rounded-xl p-4 space-y-2">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-rose-950 text-base">第 3 桌｜成人幼兒溫馨桌</span>
-                            <span class="text-xs font-bold bg-rose-200 text-rose-950 px-2 py-0.5 rounded-full">8大 2小 (10位)</span>
+                            <span class="font-black text-amber-950 text-base sm:text-lg">第 1 桌｜大孩子家庭桌</span>
+                            <span class="text-sm font-bold bg-amber-200 text-amber-950 px-2.5 py-0.5 rounded-full">7大 3小 (10位)</span>
                         </div>
-                        <ul class="space-y-1 text-stone-700 text-xs sm:text-sm">
+                        <ul class="space-y-1.5 text-stone-700 text-sm sm:text-base">
+                            <li>・<strong>阿左</strong>：3大 2小（10、7歲）＝ 5位</li>
+                            <li>・<strong>思婷</strong>：2大 1小（9歲）＝ 3位</li>
+                            <li>・<strong>阿雪</strong>：2大 0小 ＝ 2位</li>
+                        </ul>
+                    </div>
+                    <!-- 第 2 桌 -->
+                    <div class="bg-emerald-50/75 border border-emerald-200 rounded-xl p-4 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="font-black text-emerald-950 text-base sm:text-lg">第 2 桌｜大小寶歡樂桌</span>
+                            <span class="text-sm font-bold bg-emerald-200 text-emerald-950 px-2.5 py-0.5 rounded-full">6大 4小 (10位)</span>
+                        </div>
+                        <ul class="space-y-1.5 text-stone-700 text-sm sm:text-base">
+                            <li>・<strong>mir</strong>：2大 2小（7、4歲）＝ 4位</li>
+                            <li>・<strong>香菇</strong>：2大 1小（8歲）＝ 3位</li>
+                            <li>・<strong>名真</strong>：2大 1小（3歲）＝ 3位</li>
+                        </ul>
+                    </div>
+                    <!-- 第 3 桌 -->
+                    <div class="bg-rose-50/75 border border-rose-200 rounded-xl p-4 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="font-black text-rose-950 text-base sm:text-lg">第 3 桌｜成人幼兒溫馨桌</span>
+                            <span class="text-sm font-bold bg-rose-200 text-rose-950 px-2.5 py-0.5 rounded-full">8大 2小 (10位)</span>
+                        </div>
+                        <ul class="space-y-1.5 text-stone-700 text-sm sm:text-base">
                             <li>・<strong>子昕</strong>：2大 1小（3歲）＝ 3位</li>
                             <li>・<strong>chu</strong>：2大 1小（4歲）＝ 3位</li>
                             <li>・<strong>小右</strong>：2大 0小 ＝ 2位</li>
@@ -22,109 +137,109 @@
                 <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 border-b border-stone-100 pb-3.5 sm:pb-4">
                     <div>
                         <h2 class="text-lg sm:text-xl font-black text-stone-900">🏡 卓也小屋渡假園區・住宿與房型表（12/19 入住）</h2>
-                        <p class="text-xs sm:text-sm text-stone-600 mt-1">
+                        <p class="text-sm sm:text-base text-stone-600 mt-1">
                             苗栗縣三義鄉雙潭村13鄰崩山下1-5號 ｜ 037-879198 ｜ 15:30 入住 / 隔日 11:00 前退房
                         </p>
                     </div>
                     <a href="https://www.google.com/maps/search/?api=1&query=卓也小屋渡假園區" target="_blank" rel="noopener noreferrer"
-                       class="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-amber-700 hover:bg-amber-800 active:scale-[0.99] text-white text-sm font-bold px-4 py-3 rounded-xl shadow-sm transition shrink-0">
+                       class="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-amber-700 hover:bg-amber-800 active:scale-[0.99] text-white text-base font-bold px-4 py-3 rounded-xl shadow-sm transition shrink-0">
                         📍 Google Map 導航｜卓也小屋
                     </a>
                 </div>
 
                 <!-- 住宿重要須知提醒 -->
-                <div class="bg-amber-50/90 border border-amber-200 rounded-xl p-3.5 text-xs sm:text-sm text-amber-950 space-y-1">
-                    <div class="font-black text-amber-900">📢 卓也小屋住宿重要須知：</div>
+                <div class="bg-amber-50/90 border border-amber-200 rounded-xl p-4 text-sm sm:text-base text-amber-950 space-y-1.5">
+                    <div class="font-black text-amber-900 text-base sm:text-lg">📢 卓也小屋住宿重要須知：</div>
                     <p>・<strong>響應環保：</strong>園區不提供一次性備品（牙刷、牙膏、梳子、浴帽、刮鬍刀），請大家務必自備。</p>
                     <p>・<strong>館別步行距離：</strong>本館與藏山館步行距離約 8 分鐘，入住藏山館之旅客隔日早餐需步行至本館餐廳用餐。</p>
                 </div>
 
-                <!-- 手機版：單欄寬敞房型卡片（一屏完整看清，不擠壓不橫向捲動） -->
-                <div class="md:hidden space-y-2.5 text-sm">
-                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-3.5 space-y-1.5">
+                <!-- 手機版：單欄寬敞房型卡片 -->
+                <div class="md:hidden space-y-3 text-base">
+                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">1. 思婷 <span class="text-xs font-bold text-blue-700">（藏山館）</span></span>
-                            <span class="font-black text-base text-amber-800">$3,900</span>
+                            <span class="font-black text-lg text-stone-900">1. 思婷 <span class="text-sm font-bold text-blue-700">（藏山館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$3,900</span>
                         </div>
-                        <div class="text-xs text-stone-600">經典雙人房（兩大一小・9歲）｜ <span class="text-amber-700 font-bold">加床 +$500</span></div>
+                        <div class="text-sm text-stone-700">經典雙人房（兩大一小・9歲）｜ <span class="text-amber-700 font-bold">加床 +$500</span></div>
                     </div>
-                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">2. 子昕 <span class="text-xs font-bold text-blue-700">（藏山館）</span></span>
-                            <span class="font-black text-base text-amber-800">$3,400</span>
+                            <span class="font-black text-lg text-stone-900">2. 子昕 <span class="text-sm font-bold text-blue-700">（藏山館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$3,400</span>
                         </div>
-                        <div class="text-xs text-stone-600">經典雙人房（兩大一小・3歲不佔床免費）</div>
+                        <div class="text-sm text-stone-700">經典雙人房（兩大一小・3歲不佔床免費）</div>
                     </div>
-                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">3. 小右 <span class="text-xs font-bold text-blue-700">（藏山館）</span></span>
-                            <span class="font-black text-base text-amber-800">$3,400</span>
+                            <span class="font-black text-lg text-stone-900">3. 小右 <span class="text-sm font-bold text-blue-700">（藏山館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$3,400</span>
                         </div>
-                        <div class="text-xs text-stone-600">經典雙人房（兩大人）</div>
+                        <div class="text-sm text-stone-700">經典雙人房（兩大人）</div>
                     </div>
-                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">4. chu <span class="text-xs font-bold text-blue-700">（藏山館）</span></span>
-                            <span class="font-black text-base text-amber-800">$3,400</span>
+                            <span class="font-black text-lg text-stone-900">4. chu <span class="text-sm font-bold text-blue-700">（藏山館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$3,400</span>
                         </div>
-                        <div class="text-xs text-stone-600">經典雙人房（兩大一小・4歲不佔床免費）</div>
+                        <div class="text-sm text-stone-700">經典雙人房（兩大一小・4歲不佔床免費）</div>
                     </div>
-                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">5. 名真 <span class="text-xs font-bold text-blue-700">（藏山館）</span></span>
-                            <span class="font-black text-base text-amber-800">$5,000</span>
+                            <span class="font-black text-lg text-stone-900">5. 名真 <span class="text-sm font-bold text-blue-700">（藏山館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$5,000</span>
                         </div>
-                        <div class="text-xs text-stone-600">尊爵雙人房・二小床（兩大一小・3歲不佔床免費）</div>
+                        <div class="text-sm text-stone-700">尊爵雙人房・二小床（兩大一小・3歲不佔床免費）</div>
                     </div>
-                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">6. 阿雪 <span class="text-xs font-bold text-orange-700">（本館）</span></span>
-                            <span class="font-black text-base text-amber-800">$5,000</span>
+                            <span class="font-black text-lg text-stone-900">6. 阿雪 <span class="text-sm font-bold text-orange-700">（本館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$5,000</span>
                         </div>
-                        <div class="text-xs text-stone-600">協力雙人房・二小床（兩大人）</div>
+                        <div class="text-sm text-stone-700">協力雙人房・二小床（兩大人）</div>
                     </div>
-                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">7. 百合 <span class="text-xs font-bold text-orange-700">（本館）</span></span>
-                            <span class="font-black text-base text-amber-800">$5,200</span>
+                            <span class="font-black text-lg text-stone-900">7. 百合 <span class="text-sm font-bold text-orange-700">（本館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$5,200</span>
                         </div>
-                        <div class="text-xs text-stone-600">穀倉雙人房・一大床（兩大人）</div>
+                        <div class="text-sm text-stone-700">穀倉雙人房・一大床（兩大人）</div>
                     </div>
-                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">8. 香菇 <span class="text-xs font-bold text-orange-700">（本館）</span></span>
-                            <span class="font-black text-base text-amber-800">$6,100</span>
+                            <span class="font-black text-lg text-stone-900">8. 香菇 <span class="text-sm font-bold text-orange-700">（本館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$6,100</span>
                         </div>
-                        <div class="text-xs text-stone-600">VIP雙人房・一大床（兩大一小・8歲）｜ <span class="text-amber-700 font-bold">加床 +$500</span></div>
+                        <div class="text-sm text-stone-700">VIP雙人房・一大床（兩大一小・8歲）｜ <span class="text-amber-700 font-bold">加床 +$500</span></div>
                     </div>
-                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">9. mir <span class="text-xs font-bold text-orange-700">（本館）</span></span>
-                            <span class="font-black text-base text-amber-800">$6,900</span>
+                            <span class="font-black text-lg text-stone-900">9. mir <span class="text-sm font-bold text-orange-700">（本館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$6,900</span>
                         </div>
-                        <div class="text-xs text-stone-600">穀倉四人房・一大一和室（兩大兩小・7、4歲）</div>
+                        <div class="text-sm text-stone-700">穀倉四人房・一大一和室（兩大兩小・7、4歲）</div>
                     </div>
-                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-3.5 space-y-1.5">
+                    <div class="bg-orange-50/60 border border-orange-200 rounded-xl p-4 space-y-1.5">
                         <div class="flex items-center justify-between">
-                            <span class="font-black text-base text-stone-900">10. 阿左 <span class="text-xs font-bold text-orange-700">（本館）</span></span>
-                            <span class="font-black text-base text-amber-800">$7,400</span>
+                            <span class="font-black text-lg text-stone-900">10. 阿左 <span class="text-sm font-bold text-orange-700">（本館）</span></span>
+                            <span class="font-black text-lg text-amber-800">$7,400</span>
                         </div>
-                        <div class="text-xs text-stone-600">穀倉四人房・一大一和室（三大兩小・10、7歲）｜ <span class="text-amber-700 font-bold">加床 +$500</span></div>
+                        <div class="text-sm text-stone-700">穀倉四人房・一大一和室（三大兩小・10、7歲）｜ <span class="text-amber-700 font-bold">加床 +$500</span></div>
                     </div>
-                    <div class="bg-stone-50 border border-stone-200 rounded-xl p-3 text-xs text-stone-600">
+                    <div class="bg-stone-50 border border-stone-200 rounded-xl p-3.5 text-sm text-stone-700">
                         📌 <strong>加床規則：</strong>0–6 歲不佔床免費入住；7–12 歲加床 $500/人（含早餐、床墊、枕頭、棉被）。
                     </div>
-                    <div class="bg-amber-50 border border-amber-300 rounded-xl p-3.5 flex items-center justify-between">
-                        <span class="text-xs font-bold text-amber-950">住宿總計（10 房 / 30 人 / 加床 $1,500）</span>
-                        <span class="text-base font-black text-amber-800">$49,700</span>
+                    <div class="bg-amber-50 border border-amber-300 rounded-xl p-4 flex items-center justify-between">
+                        <span class="text-sm font-bold text-amber-950">住宿總計（10 房 / 30 人 / 加床 $1,500）</span>
+                        <span class="text-lg font-black text-amber-800">$49,700</span>
                     </div>
                 </div>
 
                 <!-- 電腦版：10 間房固定配置表 -->
                 <div class="hidden md:block overflow-x-auto rounded-xl border border-stone-200">
-                    <table class="w-full text-left border-collapse text-sm">
+                    <table class="w-full text-left border-collapse text-base">
                         <thead>
-                            <tr class="bg-stone-800 text-white text-xs uppercase">
+                            <tr class="bg-stone-800 text-white text-sm uppercase">
                                 <th class="py-3 px-3 text-center">序號</th>
                                 <th class="py-3 px-3">館別</th>
                                 <th class="py-3 px-3">入住戶別</th>
@@ -254,7 +369,7 @@
                                 <td class="py-3 px-3 text-center">30 人</td>
                                 <td class="py-3 px-3 text-right">$48,200</td>
                                 <td class="py-3 px-3 text-right text-amber-700">$1,500</td>
-                                <td class="py-3 px-3 text-right text-base font-black text-amber-800">$49,700</td>
+                                <td class="py-3 px-3 text-right text-lg font-black text-amber-800">$49,700</td>
                             </tr>
                         </tfoot>
                     </table>
@@ -265,73 +380,73 @@
             <div class="bg-[#fffdf9] rounded-2xl p-4 sm:p-6 shadow-sm border border-stone-200/90 space-y-4">
                 <div class="border-b border-stone-100 pb-3.5 sm:pb-4">
                     <h2 class="text-lg sm:text-xl font-black text-stone-900">🎨 卓也藍染工坊｜藍染 DIY 體驗（12/19 15:30 - 17:00）</h2>
-                    <p class="text-xs sm:text-sm text-stone-600 mt-1">
+                    <p class="text-sm sm:text-base text-stone-600 mt-1">
                         地點：園區內藍染工坊（約 60～90 分鐘）｜ 流程：挑選素胚布料 ➔ 摺疊綁橡皮筋 ➔ 天然藍靛反覆浸染 ➔ 拆線水洗脫水。建議當日下午穿著深色耐髒衣物。
                     </p>
                 </div>
 
                 <!-- 手機版：單欄寬敞藍染明細卡片 -->
-                <div class="md:hidden space-y-2.5 text-sm">
-                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3.5 flex items-center justify-between gap-2">
+                <div class="md:hidden space-y-3 text-base">
+                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-4 flex items-center justify-between gap-2">
                         <div>
-                            <div class="font-black text-base text-stone-900">香菇 <span class="text-xs font-normal text-stone-500">（1 件）</span></div>
-                            <div class="text-xs text-stone-700 mt-0.5">方巾 1</div>
+                            <div class="font-black text-lg text-stone-900">香菇 <span class="text-sm font-normal text-stone-500">（1 件）</span></div>
+                            <div class="text-sm text-stone-700 mt-0.5">方巾 1</div>
                         </div>
-                        <span class="font-black text-base text-indigo-800 shrink-0">$300</span>
+                        <span class="font-black text-lg text-indigo-800 shrink-0">$300</span>
                     </div>
-                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3.5 flex items-center justify-between gap-2">
+                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-4 flex items-center justify-between gap-2">
                         <div>
-                            <div class="font-black text-base text-stone-900">阿雪 <span class="text-xs font-normal text-stone-500">（1 件）</span></div>
-                            <div class="text-xs text-stone-700 mt-0.5">水壺袋 1</div>
+                            <div class="font-black text-lg text-stone-900">阿雪 <span class="text-sm font-normal text-stone-500">（1 件）</span></div>
+                            <div class="text-sm text-stone-700 mt-0.5">水壺袋 1</div>
                         </div>
-                        <span class="font-black text-base text-indigo-800 shrink-0">$540</span>
+                        <span class="font-black text-lg text-indigo-800 shrink-0">$540</span>
                     </div>
-                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3.5 flex items-center justify-between gap-2">
+                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-4 flex items-center justify-between gap-2">
                         <div>
-                            <div class="font-black text-base text-stone-900">思婷 <span class="text-xs font-normal text-stone-500">（2 件）</span></div>
-                            <div class="text-xs text-stone-700 mt-0.5">抱枕 1 ＋ 水壺袋 1</div>
+                            <div class="font-black text-lg text-stone-900">思婷 <span class="text-sm font-normal text-stone-500">（2 件）</span></div>
+                            <div class="text-sm text-stone-700 mt-0.5">抱枕 1 ＋ 水壺袋 1</div>
                         </div>
-                        <span class="font-black text-base text-indigo-800 shrink-0">$1,530</span>
+                        <span class="font-black text-lg text-indigo-800 shrink-0">$1,530</span>
                     </div>
-                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3.5 flex items-center justify-between gap-2">
+                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-4 flex items-center justify-between gap-2">
                         <div>
-                            <div class="font-black text-base text-stone-900">mir <span class="text-xs font-normal text-stone-500">（2 件）</span></div>
-                            <div class="text-xs text-stone-700 mt-0.5">抱枕 1 ＋ 門簾中 1</div>
+                            <div class="font-black text-lg text-stone-900">mir <span class="text-sm font-normal text-stone-500">（2 件）</span></div>
+                            <div class="text-sm text-stone-700 mt-0.5">抱枕 1 ＋ 門簾中 1</div>
                         </div>
-                        <span class="font-black text-base text-indigo-800 shrink-0">$1,980</span>
+                        <span class="font-black text-lg text-indigo-800 shrink-0">$1,980</span>
                     </div>
-                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3.5 flex items-center justify-between gap-2">
+                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-4 flex items-center justify-between gap-2">
                         <div>
-                            <div class="font-black text-base text-stone-900">阿左 <span class="text-xs font-normal text-stone-500">（2 件）</span></div>
-                            <div class="text-xs text-stone-700 mt-0.5">水壺袋 1 ＋ 門簾中 1</div>
+                            <div class="font-black text-lg text-stone-900">阿左 <span class="text-sm font-normal text-stone-500">（2 件）</span></div>
+                            <div class="text-sm text-stone-700 mt-0.5">水壺袋 1 ＋ 門簾中 1</div>
                         </div>
-                        <span class="font-black text-base text-indigo-800 shrink-0">$1,530</span>
+                        <span class="font-black text-lg text-indigo-800 shrink-0">$1,530</span>
                     </div>
-                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3.5 flex items-center justify-between gap-2">
+                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-4 flex items-center justify-between gap-2">
                         <div>
-                            <div class="font-black text-base text-stone-900">chu <span class="text-xs font-normal text-stone-500">（1 件）</span></div>
-                            <div class="text-xs text-stone-700 mt-0.5">水壺袋 1</div>
+                            <div class="font-black text-lg text-stone-900">chu <span class="text-sm font-normal text-stone-500">（1 件）</span></div>
+                            <div class="text-sm text-stone-700 mt-0.5">水壺袋 1</div>
                         </div>
-                        <span class="font-black text-base text-indigo-800 shrink-0">$540</span>
+                        <span class="font-black text-lg text-indigo-800 shrink-0">$540</span>
                     </div>
-                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3.5 flex items-center justify-between gap-2">
+                    <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-4 flex items-center justify-between gap-2">
                         <div>
-                            <div class="font-black text-base text-stone-900">小右 <span class="text-xs font-normal text-stone-500">（2 件）</span></div>
-                            <div class="text-xs text-stone-700 mt-0.5">抱枕 2</div>
+                            <div class="font-black text-lg text-stone-900">小右 <span class="text-sm font-normal text-stone-500">（2 件）</span></div>
+                            <div class="text-sm text-stone-700 mt-0.5">抱枕 2</div>
                         </div>
-                        <span class="font-black text-base text-indigo-800 shrink-0">$1,980</span>
+                        <span class="font-black text-lg text-indigo-800 shrink-0">$1,980</span>
                     </div>
-                    <div class="bg-indigo-100/80 border border-indigo-300 rounded-xl p-3.5 flex items-center justify-between">
-                        <span class="text-xs font-bold text-indigo-950">藍染預訂合計（7 組 / 共 11 件）</span>
-                        <span class="text-base font-black text-indigo-900">$8,400</span>
+                    <div class="bg-indigo-100/80 border border-indigo-300 rounded-xl p-4 flex items-center justify-between">
+                        <span class="text-sm font-bold text-indigo-950">藍染預訂合計（7 組 / 共 11 件）</span>
+                        <span class="text-lg font-black text-indigo-900">$8,400</span>
                     </div>
                 </div>
 
                 <!-- 電腦版：各戶藍染 DIY 預訂明細表 -->
                 <div class="hidden md:block overflow-x-auto rounded-xl border border-stone-200">
-                    <table class="w-full text-left border-collapse text-sm">
+                    <table class="w-full text-left border-collapse text-base">
                         <thead>
-                            <tr class="bg-indigo-900 text-white text-xs uppercase">
+                            <tr class="bg-indigo-900 text-white text-sm uppercase">
                                 <th class="py-2.5 px-4">預訂戶別</th>
                                 <th class="py-2.5 px-4">訂購品項內容</th>
                                 <th class="py-2.5 px-4 text-center">件數</th>
@@ -386,38 +501,240 @@
                             <tr class="bg-indigo-50 font-bold text-indigo-950 border-t-2 border-indigo-200">
                                 <td class="py-3 px-4" colspan="2">藍染預訂合計（7 組）</td>
                                 <td class="py-3 px-4 text-center">11 件</td>
-                                <td class="py-3 px-4 text-right text-base font-black">$8,400</td>
+                                <td class="py-3 px-4 text-right text-lg font-black">$8,400</td>
                             </tr>
                         </tfoot>
                     </table>
                 </div>
             </div>
         </section>
-<!-- ... existing code ... -->
+
+        <!-- ==================== PAGE 3：Day 1 詳細行程 ==================== -->
+        <section id="tab-3" class="tab-panel space-y-4 sm:space-y-5">
+            <div class="bg-[#fffdf9] rounded-2xl p-4 sm:p-6 shadow-sm border border-stone-200/90 space-y-5">
+                <div class="border-b border-stone-100 pb-3.5">
+                    <h2 class="text-xl sm:text-2xl font-black text-amber-900">🚗 Day 1｜2026/12/19 (六) 詳細時間軸與導航</h2>
+                    <p class="text-sm sm:text-base text-stone-600 mt-1">高雄出發 ➔ 公館午餐 ➔ 銅鑼彈珠汽水 ➔ 三義卓也小屋藍染 ➔ 三義晚餐</p>
+                </div>
+
+                <!-- 時間軸卡片 -->
+                <div class="space-y-4">
+                    <!-- 09:30 -->
+                    <div class="bg-stone-50 border border-stone-200 rounded-xl p-4 space-y-2">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-stone-800 text-white text-sm font-black px-3 py-1 rounded-full">09:30 高雄出發</span>
+                            <span class="text-sm font-bold text-stone-500">車程約 2.5～3 小時</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">各車依約定地點出發北上苗栗公館</h3>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            建議行駛國道 1 號或國道 3 號轉國道 1 號苗栗交流道下，中途可視各車需求停靠 <strong>清水服務區</strong> 或 <strong>西湖服務區</strong> 休息上廁所，預計 12:20 前抵達公館餐廳。
+                        </p>
+                    </div>
+
+                    <!-- 12:30 -->
+                    <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-4 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-amber-700 text-white text-sm font-black px-3 py-1 rounded-full">12:30 午餐時光（已訂位）</span>
+                            <span class="text-sm font-bold text-amber-900">苗栗縣公館鄉福基村45號</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">紅棗食府｜公館紅棗養生客家料理</h3>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            公館在地人氣紅棗主題餐廳，招牌菜色包含紅棗醉雞、紅棗香腸、梅干扣肉、棗香蒸魚與免費暢飲的紅棗茶！<strong>提醒：用餐至 13:30 準時集合上車</strong>，前往下一站（車程約 12 分鐘）。
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=紅棗食府+苗栗縣公館鄉" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-1.5 bg-amber-700 hover:bg-amber-800 text-white text-sm sm:text-base font-bold px-4 py-2.5 rounded-xl transition">
+                            📍 Google Map 導航｜紅棗食府
+                        </a>
+                    </div>
+
+                    <!-- 13:45 -->
+                    <div class="bg-rose-50/70 border border-rose-200 rounded-xl p-4 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-rose-700 text-white text-sm font-black px-3 py-1 rounded-full">13:45 ⚠️ 固定場次準時開始</span>
+                            <span class="text-sm font-bold text-rose-900">苗栗縣銅鑼鄉民生路11號</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">大補內彈珠汽水觀光工廠（DIY 體驗＋喝到飽）</h3>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            <strong>13:45 場次準時開始，無法延後，請務必準時抵達！</strong>全票 $250/人（3 歲以下免票），活動包含懷舊導覽、親手製作專屬彈珠汽水、彈珠台闖關與爆米花＆彈珠汽水無限暢飲！
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=大補內彈珠汽水觀光工廠" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-1.5 bg-rose-700 hover:bg-rose-800 text-white text-sm sm:text-base font-bold px-4 py-2.5 rounded-xl transition">
+                            📍 Google Map 導航｜大補內彈珠汽水觀光工廠
+                        </a>
+                    </div>
+
+                    <!-- 15:30 -->
+                    <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-indigo-700 text-white text-sm font-black px-3 py-1 rounded-full">15:30 入住 ＆ 藍染 DIY</span>
+                            <span class="text-sm font-bold text-indigo-900">苗栗縣三義鄉雙潭村13鄰崩山下1-5號</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">卓也小屋渡假園區 Check-in ＆ 藍染工坊體驗</h3>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            15:30 辦理入住並前往藍染工坊製作預訂品項（15:30–17:00）。園區內有小橋流水、白鵝與森林步道，記得自備牙刷牙膏等一次性備品。
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=卓也小屋渡假園區" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-1.5 bg-indigo-700 hover:bg-indigo-800 text-white text-sm sm:text-base font-bold px-4 py-2.5 rounded-xl transition">
+                            📍 Google Map 導航｜卓也小屋
+                        </a>
+                    </div>
+
+                    <!-- 18:00 -->
+                    <div class="bg-orange-50/70 border border-orange-200 rounded-xl p-4 space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-orange-700 text-white text-sm font-black px-3 py-1 rounded-full">18:00 晚餐時光（自由單點）</span>
+                            <span class="text-sm font-bold text-orange-900">三義市區美食三選一</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">三義市區晚餐推薦（非合菜・各戶自由點餐）</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm sm:text-base">
+                            <div class="bg-white border border-orange-200 rounded-xl p-3.5 space-y-2">
+                                <div class="font-black text-stone-900">1. 金榜麵館</div>
+                                <p class="text-sm text-stone-600">大份量客家粄條、豬頭肉麵與現切小菜，附免費停車場，營業至 20:00。</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=金榜麵館+苗栗三義" target="_blank" rel="noopener noreferrer" class="inline-block text-sm font-bold text-orange-700 hover:underline">📍 導航至金榜麵館 ➔</a>
+                            </div>
+                            <div class="bg-white border border-orange-200 rounded-xl p-3.5 space-y-2">
+                                <div class="font-black text-stone-900">2. 賴新魁麵館</div>
+                                <p class="text-sm text-stone-600">70 年老字號餛飩粄條與骨肉湯，就在金榜麵館隔壁，可依人潮分流。</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=賴新魁麵館+苗栗三義" target="_blank" rel="noopener noreferrer" class="inline-block text-sm font-bold text-orange-700 hover:underline">📍 導航至賴新魁麵館 ➔</a>
+                            </div>
+                            <div class="bg-white border border-orange-200 rounded-xl p-3.5 space-y-2">
+                                <div class="font-black text-stone-900">3. 三義六角亭燒烤</div>
+                                <p class="text-sm text-stone-600">炭火串燒與現烤美食，營業至 23:30，適合晚餐或買回卓也小屋當宵夜。</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=三義六角亭燒烤" target="_blank" rel="noopener noreferrer" class="inline-block text-sm font-bold text-orange-700 hover:underline">📍 導航至六角亭燒烤 ➔</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PAGE 4：Day 2 詳細行程 ==================== -->
+        <section id="tab-4" class="tab-panel space-y-4 sm:space-y-5">
+            <div class="bg-[#fffdf9] rounded-2xl p-4 sm:p-6 shadow-sm border border-stone-200/90 space-y-5">
+                <div class="border-b border-stone-100 pb-3.5">
+                    <h2 class="text-xl sm:text-2xl font-black text-emerald-900">🚂 Day 2｜2026/12/20 (日) 詳細時間軸與導航</h2>
+                    <p class="text-sm sm:text-base text-stone-600 mt-1">卓也早餐退房 ➔ 舊山線鐵道自行車 B 路線 ➔ 穎川美食館 ➔ 卓蘭採草莓 ➔ 返回高雄</p>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- 07:30 -->
+                    <div class="bg-stone-50 border border-stone-200 rounded-xl p-4 space-y-2">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-stone-800 text-white text-sm font-black px-3 py-1 rounded-full">07:30 早餐 ＆ 08:40 退房出發</span>
+                            <span class="text-sm font-bold text-stone-500">卓也小屋本館餐廳</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">享用園區養生蔬食早餐 ＆ 辦理退房手續</h3>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            入住藏山館的夥伴請預留約 8 分鐘步行至本館餐廳用餐。請於 <strong>08:40 前將行李上車並完成退房</strong>，準時前往龍騰站領票！
+                        </p>
+                    </div>
+
+                    <!-- 09:30 -->
+                    <div class="bg-emerald-50/75 border border-emerald-200 rounded-xl p-4 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-emerald-700 text-white text-sm font-black px-3 py-1 rounded-full">09:30 - 10:50｜場次 (B1)</span>
+                            <span class="text-sm font-bold text-emerald-900">⚠️ 09:00 前務必抵達龍騰站報到</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">舊山線鐵道自行車｜B 路線：龍騰站 ←→ 勝興站</h3>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            已預訂 <strong>2026-12-20 (B1) 09:30–10:50 班次（全團 30 張）</strong>，從<strong>龍騰站</strong>發車往返勝興站（途中經 2 號時光隧道燈光秀，於勝興老街停留自由逛街後原車返回龍騰站）。請務必提前 30–40 分鐘（08:50–09:00）抵達龍騰站取票並聽取安全講習！
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=舊山線鐵道自行車+龍騰站" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-1.5 bg-emerald-700 hover:bg-emerald-800 text-white text-sm sm:text-base font-bold px-4 py-2.5 rounded-xl transition">
+                            📍 Google Map 導航｜鐵道自行車・龍騰站
+                        </a>
+                    </div>
+
+                    <!-- 11:30 -->
+                    <div class="bg-amber-50/75 border border-amber-200 rounded-xl p-4 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-amber-700 text-white text-sm font-black px-3 py-1 rounded-full">11:30 午餐時光（開 3 大圓桌）</span>
+                            <span class="text-sm font-bold text-amber-900">苗栗縣三義鄉廣盛村94號</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">穎川美食館｜百年三合院傳統客家合菜</h3>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            隱藏在三義廣盛老街的古厝三合院客家餐廳，大庭院空間寬敞方便小朋友走動！必點招牌白斬土雞、梅干扣肉、客家小炒與悶筍，附設停車場且順路往卓蘭方向。
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=穎川美食館+苗栗三義" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-1.5 bg-amber-700 hover:bg-amber-800 text-white text-sm sm:text-base font-bold px-4 py-2.5 rounded-xl transition">
+                            📍 Google Map 導航｜穎川美食館
+                        </a>
+                    </div>
+
+                    <!-- 14:00 -->
+                    <div class="bg-rose-50/75 border border-rose-200 rounded-xl p-4 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="bg-rose-700 text-white text-sm font-black px-3 py-1 rounded-full">14:00 午後親子採果</span>
+                            <span class="text-sm font-bold text-rose-900">苗栗縣卓蘭鎮（台 3 線沿線）</span>
+                        </div>
+                        <h3 class="text-lg font-black text-stone-900">卓蘭觀光果園採草莓 ＆ 採買伴手禮</h3>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            12 月正是苗栗大湖與卓蘭第一期高架草莓盛產季！帶小朋友體驗親手剪新鮮大草莓，採完後順道購買水果與伴手禮，預計 <strong>16:00 集合出發返回高雄</strong>。
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=卓蘭採草莓" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-1.5 bg-rose-700 hover:bg-rose-800 text-white text-sm sm:text-base font-bold px-4 py-2.5 rounded-xl transition">
+                            📍 Google Map 導航｜卓蘭草莓園
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PAGE 5：行李打包清單 ==================== -->
+        <section id="tab-5" class="tab-panel space-y-4 sm:space-y-5">
+            <div class="bg-[#fffdf9] rounded-2xl p-4 sm:p-6 shadow-sm border border-stone-200/90 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3.5">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-black text-stone-900">🎒 親子行前行李打包清單（自動儲存進度）</h2>
+                        <p class="text-sm sm:text-base text-stone-600 mt-1">勾選項目會自動儲存在您的手機瀏覽器中，方便出發前逐一核對。</p>
+                    </div>
+                    <button type="button" onclick="resetPackingList()" class="text-sm font-bold text-stone-600 hover:text-rose-700 bg-stone-100 hover:bg-rose-50 px-3.5 py-2 rounded-xl transition">
+                        🔄 全部重設
+                    </button>
+                </div>
+
+                <div id="packing-list-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+                <!-- 個人隨手備忘錄 -->
+                <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-4 space-y-2">
+                    <label for="personal-memo" class="block text-base font-black text-amber-950">📝 我的隨手備忘錄（自動保存）</label>
+                    <textarea id="personal-memo" rows="3" placeholder="可在此記錄要買的伴手禮、車位號碼或小孩特殊需求..." class="w-full rounded-xl border border-amber-300 bg-white p-3 text-base text-stone-800 focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PAGE 6：現場共同支出計算機 ==================== -->
+        <section id="tab-6" class="tab-panel space-y-4 sm:space-y-5">
+            <div class="bg-[#fffdf9] rounded-2xl p-4 sm:p-6 shadow-sm border border-stone-200/90 space-y-4">
+                <div class="border-b border-stone-100 pb-3.5">
+                    <h2 class="text-xl sm:text-2xl font-black text-stone-900">🧾 現場共同支出＆餐費分攤計算機</h2>
+                    <p class="text-sm sm:text-base text-stone-600 mt-1">適合現場登記紅棗食府午餐、穎川美食館午餐或共同飲料零食，自動依人數權重精算各戶應攤金額。</p>
+                </div>
+
                 <!-- 餐費權重說明 -->
-                <div class="bg-stone-50 border border-stone-200 rounded-xl p-3.5 sm:p-4 text-xs sm:text-sm text-stone-700 space-y-1.5">
-                    <div class="font-black text-stone-900">團體合菜分攤權重規則（總計 21.5 份）：</div>
+                <div class="bg-stone-50 border border-stone-200 rounded-xl p-4 text-sm sm:text-base text-stone-700 space-y-1.5">
+                    <div class="font-black text-stone-900 text-base sm:text-lg">團體合菜分攤權重規則（總計 21.5 份）：</div>
                     <p>・<strong>大人（滿 12 歲以上）算 1 份：</strong>參與合菜 9 戶共 19 位大人 ＝ 19 份。</p>
                     <p>・<strong>國小學童（7～10 歲）算 0.5 份：</strong>思婷(9歲)、香菇(8歲)、mir(7歲)、阿左(7歲、10歲)，共 5 位 ＝ 2.5 份。</p>
                     <p>・<strong>幼兒園小童（3～4 歲）免費不計：</strong>子昕(3歲)、chu(4歲)、名真(3歲)、mir(4歲)，共 4 位 ＝ 0 份。</p>
-                    <p class="text-xs text-stone-500 pt-1">※ <strong>阿雪</strong>家庭餐食自行點餐自理，<strong>不參與合菜分攤</strong>；若選「9 戶平均分攤」則由參與公費之 9 戶均分。</p>
+                    <p class="text-sm text-stone-500 pt-1">※ <strong>阿雪</strong>家庭餐食自行點餐自理，<strong>不參與合菜分攤</strong>；若選「9 戶平均分攤」則由參與公費之 9 戶均分。</p>
                 </div>
 
-                <!-- 新增一筆現場消費表單（手機 input 採 text-base 防自動縮放） -->
-                <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-3.5 sm:p-4 space-y-3.5">
-                    <h3 class="text-sm font-black text-amber-950">➕ 登記一筆現場共同支出</h3>
+                <!-- 新增一筆現場消費表單 -->
+                <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-4 space-y-3.5">
+                    <h3 class="text-base font-black text-amber-950">➕ 登記一筆現場共同支出</h3>
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
                         <div>
-                            <label class="block text-xs font-bold text-stone-700 mb-1">消費項目名稱</label>
-                            <input type="text" id="exp-title" placeholder="例如：紅棗食府午餐" class="w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base sm:text-sm">
+                            <label class="block text-sm font-bold text-stone-700 mb-1">消費項目名稱</label>
+                            <input type="text" id="exp-title" placeholder="例如：紅棗食府午餐" class="w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base">
                         </div>
                         <div>
-                            <label class="block text-xs font-bold text-stone-700 mb-1">總金額（元）</label>
-                            <input type="number" id="exp-amount" inputmode="numeric" placeholder="例如：6500" min="1" class="w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base sm:text-sm">
+                            <label class="block text-sm font-bold text-stone-700 mb-1">總金額（元）</label>
+                            <input type="number" id="exp-amount" inputmode="numeric" placeholder="例如：6500" min="1" class="w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base">
                         </div>
                         <div>
-                            <label class="block text-xs font-bold text-stone-700 mb-1">先代墊付款人</label>
-                            <select id="exp-payer" class="w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base sm:text-sm">
+                            <label class="block text-sm font-bold text-stone-700 mb-1">先代墊付款人</label>
+                            <select id="exp-payer" class="w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base">
                                 <option value="百合">百合</option>
                                 <option value="思婷">思婷</option>
                                 <option value="子昕">子昕</option>
@@ -430,16 +747,184 @@
                                 <option value="阿雪">阿雪</option>
                             </select>
                         </div>
-<!-- ... existing code ... -->
+                        <div>
+                            <label class="block text-sm font-bold text-stone-700 mb-1">分攤計算方式</label>
+                            <select id="exp-mode" class="w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base">
+                                <option value="weight">依合菜權重（21.5份）</option>
+                                <option value="equal9">9 戶平均分攤（不含阿雪）</option>
+                                <option value="equal10">全團 10 戶平均分攤</option>
+                            </select>
+                        </div>
+                        <div class="flex items-end">
+                            <button type="button" onclick="addLiveExpense()" class="w-full bg-amber-700 hover:bg-amber-800 active:scale-[0.99] text-white font-bold text-base py-2.5 px-4 rounded-xl shadow-sm transition">
+                                新增計算
+                            </button>
+                        </div>
+                    </div>
+                    <div id="exp-error-msg" class="hidden text-sm font-bold text-rose-700"></div>
+                </div>
+
+                <!-- 支出明細與各戶結算區 -->
+                <div id="live-expenses-container" class="space-y-4"></div>
+            </div>
+        </section>
+
+        <!-- ==================== PAGE 7：給百合費用總表（純白底色＋已經繳費按鈕） ==================== -->
+        <section id="tab-7" class="tab-panel space-y-4 sm:space-y-5">
+            <div class="bg-white rounded-2xl p-4 sm:p-6 shadow-sm border border-stone-200 space-y-4">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 border-b border-stone-100 pb-4">
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-black text-stone-900">💰 給百合費用總表（行前預訂款項）</h2>
+                        <p class="text-sm sm:text-base text-stone-600 mt-1">
+                            包含卓也小屋住宿、藍染 DIY、大補內彈珠汽水門票、舊山線鐵道自行車票券。
+                        </p>
+                    </div>
+                    <button type="button" onclick="copyBankAccount()" id="copy-bank-btn"
+                            class="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-stone-800 active:scale-[0.99] text-white text-base font-bold px-4 py-3 rounded-xl shadow-sm transition shrink-0">
+                        📋 複製百合轉帳帳號（812 Richart）
+                    </button>
+                </div>
+
+                <!-- 轉帳資訊與收款進度統計 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <div class="bg-white border border-stone-200 rounded-xl p-4 text-sm sm:text-base space-y-1">
+                        <div class="font-black text-stone-900">🏦 百合收款帳戶資訊：</div>
+                        <p class="text-stone-700">銀行代碼：<strong>812 台新銀行（Richart）</strong></p>
+                        <p class="text-stone-700">轉帳帳號：<strong id="bank-account-text" class="font-mono text-base sm:text-lg text-amber-800">2888-10-0812345-6</strong></p>
+                    </div>
+                    <div id="baihe-payment-progress" class="bg-white border border-stone-200 rounded-xl p-4 text-sm sm:text-base flex flex-col justify-center"></div>
+                </div>
+
+                <!-- 手機版：純白底色每家明細卡片＋已經繳費按鈕 -->
+                <div id="baihe-mobile-cards" class="md:hidden space-y-3"></div>
+
+                <!-- 電腦版：純白底色每家明細表格＋已經繳費按鈕 -->
+                <div class="hidden md:block overflow-x-auto rounded-xl border border-stone-200 bg-white">
+                    <table class="w-full text-left border-collapse text-base bg-white">
+                        <thead>
+                            <tr class="bg-stone-900 text-white text-sm uppercase">
+                                <th class="py-3 px-3">戶別</th>
+                                <th class="py-3 px-3 text-right">卓也住宿</th>
+                                <th class="py-3 px-3 text-right">藍染 DIY</th>
+                                <th class="py-3 px-3 text-right">彈珠汽水</th>
+                                <th class="py-3 px-3 text-right">鐵道自行車</th>
+                                <th class="py-3 px-3 text-right">應匯總計</th>
+                                <th class="py-3 px-3 text-center">繳費狀態</th>
+                            </tr>
+                        </thead>
+                        <tbody id="baihe-desktop-tbody" class="divide-y divide-stone-200 bg-white"></tbody>
+                        <tfoot>
+                            <tr class="bg-white font-black text-stone-900 border-t-2 border-stone-300">
+                                <td class="py-3 px-3">全團 10 戶總計</td>
+                                <td class="py-3 px-3 text-right">$49,700</td>
+                                <td class="py-3 px-3 text-right">$8,400</td>
+                                <td class="py-3 px-3 text-right">$7,000</td>
+                                <td class="py-3 px-3 text-right">$7,525</td>
+                                <td class="py-3 px-3 text-right text-lg text-amber-800">$72,625</td>
+                                <td class="py-3 px-3 text-center text-sm text-stone-500">含百合自付 $6,270</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
                 <!-- 票券計算補充說明 -->
-                <div class="bg-stone-50 border border-stone-200 rounded-xl p-3.5 sm:p-4 text-xs sm:text-sm text-stone-600 space-y-1.5">
-                    <div class="font-bold text-stone-800">📌 票券明細計算說明：</div>
+                <div class="bg-white border border-stone-200 rounded-xl p-4 text-sm sm:text-base text-stone-700 space-y-1.5">
+                    <div class="font-bold text-stone-900">📌 票券明細計算說明：</div>
                     <p>・<strong>大補內彈珠汽水門票（$250/張）：</strong>滿 4 歲以上皆需購票（含 4 歲幼兒），僅 3 歲以下免票（子昕家 3 歲、名真家 3 歲免票），全團共 <strong>28 張</strong>（$7,000）。</p>
                     <p>・<strong>舊山線鐵道自行車（全票 $285 / 幼童票 $220）：</strong>滿 3 歲且身高達 95 公分之幼童需購幼童票 $220（子昕、chu、名真、mir 家 4 歲各 1 張），其餘成人與國小學童計全票 $285（阿左家計 5 張全票 $1,425），全團共 <strong>30 張</strong>（$7,525）。</p>
                 </div>
             </div>
         </section>
-<!-- ... existing code ... -->
+    </main>
+
+    <!-- ==================== 底部 7 分頁一次展開導覽列 ==================== -->
+    <nav class="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-stone-200 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] z-40">
+        <div id="bottom-nav-grid" class="max-w-5xl mx-auto grid grid-cols-7 gap-0.5 px-1 py-1.5 sm:px-3 sm:py-2"></div>
+    </nav>
+
+    <!-- ==================== 訊息提示 Toast ==================== -->
+    <div id="toast-banner" class="fixed top-4 left-1/2 -translate-x-1/2 bg-stone-900 text-white text-base font-bold px-4 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-200 z-50"></div>
+
+    <script>
+        /* ==================== 1. 全局常數與狀態 ==================== */
+        const NAV_ITEMS = [
+            { id: 'tab-1', icon: '🗺️', label: '總覽' },
+            { id: 'tab-2', icon: '🏡', label: '住宿' },
+            { id: 'tab-3', icon: '🚗', label: 'Day1' },
+            { id: 'tab-4', icon: '🚂', label: 'Day2' },
+            { id: 'tab-5', icon: '🎒', label: '行李' },
+            { id: 'tab-6', icon: '🧾', label: '支出' },
+            { id: 'tab-7', icon: '💰', label: '費用' }
+        ];
+        let currentTabId = 'tab-1';
+
+        const PACKING_STORAGE_KEY = 'miaoli_2026_packing_v2';
+        const MEMO_STORAGE_KEY    = 'miaoli_2026_memo_v2';
+        const EXPENSE_STORAGE_KEY = 'miaoli_2026_expenses_v2';
+        const PAID_STORAGE_KEY    = 'miaoli_2026_baihe_paid_v2';
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-banner');
+            if (!toast) return;
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0');
+            toast.classList.add('opacity-100');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+            }, 2200);
+        }
+
+        /* ==================== 2. 底部 7 分頁導覽與切換 ==================== */
+        function renderBottomNavigation() {
+            const navGrid = document.getElementById('bottom-nav-grid');
+            if (!navGrid) return;
+            navGrid.innerHTML = NAV_ITEMS.map(item => {
+                const isActive = item.id === currentTabId;
+                return `
+                    <button type="button" onclick="switchTab('${item.id}')"
+                            class="flex flex-col items-center justify-center py-1.5 sm:py-2 px-0.5 rounded-xl transition active:scale-95 ${
+                                isActive
+                                    ? 'bg-amber-100 text-amber-950 font-black shadow-xs'
+                                    : 'text-stone-600 hover:bg-stone-100 font-bold'
+                            }">
+                        <span class="text-lg sm:text-xl leading-none mb-1">${item.icon}</span>
+                        <span class="text-sm sm:text-base tracking-tight leading-none">${item.label}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        window.switchTab = function(tabId) {
+            currentTabId = tabId;
+            document.querySelectorAll('.tab-panel').forEach(panel => {
+                panel.classList.toggle('active', panel.id === tabId);
+            });
+            renderBottomNavigation();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        /* ==================== 3. 出發倒數計時器 ==================== */
+        function updateCountdown() {
+            const badge = document.getElementById('countdown-badge');
+            if (!badge) return;
+            const target = new Date('2026-12-19T09:30:00+08:00').getTime();
+            const now = Date.now();
+            const diff = target - now;
+
+            if (diff <= 0) {
+                badge.textContent = '🎉 旅程開心進行中！';
+                return;
+            }
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            badge.textContent = `⏳ 距離出發還有 ${days} 天 ${hours} 時 ${mins} 分`;
+        }
+
+        /* ==================== 4. 第 5 頁：行李打包清單 ==================== */
+        const PACKING_CATEGORIES = [
             {
                 title: '🍼 親子與個人常備用品',
                 items: [
@@ -450,7 +935,70 @@
                     '折疊傘或輕便雨衣（以備山區陣雨）'
                 ]
             },
-<!-- ... existing code ... -->
+            {
+                title: '🧥 12 月苗栗山區保暖衣物',
+                items: [
+                    '防風保暖外套（三義山區早晚溫差大，約 13–18°C）',
+                    '深色耐髒上衣與長褲（Day 1 下午藍染 DIY 防止染料濺到）',
+                    '好穿好走的運動鞋（卓也步道、勝興老街與草莓園泥地）',
+                    '換洗衣物 2 套、保暖睡衣、厚襪子'
+                ]
+            },
+            {
+                title: '🪪 證件與行車必備物品',
+                items: [
+                    '健保卡、身分證、駕照（大人與孩童健保卡務必攜帶）',
+                    '手機充電器、行動電源、車用充電線',
+                    '現金（採草莓、三義小吃店與伴手禮多收現金）',
+                    '兒童安全座椅、車上安撫玩具或繪本'
+                ]
+            }
+        ];
+
+        function getCheckedPacking() {
+            try {
+                return JSON.parse(localStorage.getItem(PACKING_STORAGE_KEY) || '{}');
+            } catch { return {}; }
+        }
+
+        function renderPackingList() {
+            const container = document.getElementById('packing-list-container');
+            if (!container) return;
+            const checkedMap = getCheckedPacking();
+
+            container.innerHTML = PACKING_CATEGORIES.map((cat, cIdx) => `
+                <div class="bg-stone-50 border border-stone-200 rounded-xl p-4 space-y-2.5">
+                    <h3 class="font-black text-stone-900 text-base sm:text-lg">${cat.title}</h3>
+                    <div class="space-y-2">
+                        ${cat.items.map((item, iIdx) => {
+                            const key = `${cIdx}_${iIdx}`;
+                            const isChecked = !!checkedMap[key];
+                            return `
+                                <label class="flex items-start gap-2.5 cursor-pointer select-none p-2 rounded-lg hover:bg-white transition">
+                                    <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="togglePackingItem('${key}')"
+                                           class="mt-1 w-5 h-5 rounded accent-amber-700 shrink-0">
+                                    <span class="text-sm sm:text-base ${isChecked ? 'line-through text-stone-400' : 'text-stone-800'}">${item}</span>
+                                </label>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        window.togglePackingItem = function(key) {
+            const checkedMap = getCheckedPacking();
+            checkedMap[key] = !checkedMap[key];
+            localStorage.setItem(PACKING_STORAGE_KEY, JSON.stringify(checkedMap));
+            renderPackingList();
+        };
+
+        window.resetPackingList = function() {
+            localStorage.removeItem(PACKING_STORAGE_KEY);
+            renderPackingList();
+            showToast('🔄 已重設行李打包清單');
+        };
+
         /* ==================== 5. 第 6 頁：現場共同支出動態計算機 ==================== */
         const HOUSEHOLDS = [
             { name: '百合', weight: 2.0, desc: '2大' },
@@ -464,8 +1012,135 @@
             { name: '阿左', weight: 4.0, desc: '3大2國小' },
             { name: '阿雪', weight: 0.0, desc: '2大（合菜自理）' }
         ];
-<!-- ... existing code ... -->
-        /* ==================== 6. 第 7 頁：給百合費用明細與 Richart 轉帳 ==================== */
+
+        function getLiveExpenses() {
+            try {
+                return JSON.parse(localStorage.getItem(EXPENSE_STORAGE_KEY) || '[]');
+            } catch { return []; }
+        }
+
+        window.addLiveExpense = function() {
+            const titleEl = document.getElementById('exp-title');
+            const amountEl = document.getElementById('exp-amount');
+            const payerEl = document.getElementById('exp-payer');
+            const modeEl = document.getElementById('exp-mode');
+            const errEl = document.getElementById('exp-error-msg');
+
+            const title = titleEl.value.trim();
+            const amount = Number(amountEl.value);
+            if (!title || !amount || amount <= 0) {
+                errEl.textContent = '⚠️ 請輸入消費項目名稱與大於 0 的金額！';
+                errEl.classList.remove('hidden');
+                return;
+            }
+            errEl.classList.add('hidden');
+
+            const list = getLiveExpenses();
+            list.push({
+                id: Date.now(),
+                title,
+                amount,
+                payer: payerEl.value,
+                mode: modeEl.value
+            });
+            localStorage.setItem(EXPENSE_STORAGE_KEY, JSON.stringify(list));
+            titleEl.value = '';
+            amountEl.value = '';
+            renderLiveExpenses();
+            showToast(`✅ 已新增「${title}」$${amount.toLocaleString()}`);
+        };
+
+        window.deleteLiveExpense = function(id) {
+            const list = getLiveExpenses().filter(item => item.id !== id);
+            localStorage.setItem(EXPENSE_STORAGE_KEY, JSON.stringify(list));
+            renderLiveExpenses();
+            showToast('🗑️ 已刪除該筆支出');
+        };
+
+        function renderLiveExpenses() {
+            const container = document.getElementById('live-expenses-container');
+            if (!container) return;
+            const list = getLiveExpenses();
+
+            if (list.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 bg-stone-50 border border-dashed border-stone-300 rounded-xl text-stone-500 text-base">
+                        目前尚未登記任何現場共同支出，可在上方輸入項目即時分攤計算！
+                    </div>
+                `;
+                return;
+            }
+
+            const netMap = {};
+            HOUSEHOLDS.forEach(h => { netMap[h.name] = { paid: 0, share: 0 }; });
+
+            list.forEach(item => {
+                if (netMap[item.payer]) netMap[item.payer].paid += item.amount;
+                if (item.mode === 'weight') {
+                    HOUSEHOLDS.forEach(h => {
+                        netMap[h.name].share += (item.amount * (h.weight / 21.5));
+                    });
+                } else if (item.mode === 'equal9') {
+                    HOUSEHOLDS.forEach(h => {
+                        if (h.name !== '阿雪') netMap[h.name].share += (item.amount / 9);
+                    });
+                } else {
+                    HOUSEHOLDS.forEach(h => {
+                        netMap[h.name].share += (item.amount / 10);
+                    });
+                }
+            });
+
+            const modeLabelMap = {
+                weight: '依合菜權重（21.5份）',
+                equal9: '9 戶均分（不含阿雪）',
+                equal10: '10 戶均分'
+            };
+
+            container.innerHTML = `
+                <div class="space-y-2.5">
+                    <h3 class="font-black text-stone-900 text-base sm:text-lg">📋 已登記支出明細（共 ${list.length} 筆）</h3>
+                    <div class="space-y-2.5">
+                        ${list.map(item => `
+                            <div class="flex items-center justify-between gap-2 bg-stone-50 border border-stone-200 rounded-xl p-3.5 text-base">
+                                <div>
+                                    <div class="font-black text-stone-900">${item.title} <span class="text-amber-800 ml-1">$${item.amount.toLocaleString()}</span></div>
+                                    <div class="text-sm text-stone-600">代墊：${item.payer} ｜ ${modeLabelMap[item.mode]}</div>
+                                </div>
+                                <button type="button" onclick="deleteLiveExpense(${item.id})" class="text-sm font-bold text-rose-700 bg-rose-50 hover:bg-rose-100 px-3 py-2 rounded-lg shrink-0">
+                                    刪除
+                                </button>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <div class="space-y-2.5">
+                    <h3 class="font-black text-stone-900 text-base sm:text-lg">🧮 各戶應攤與多退少補結算</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5">
+                        ${HOUSEHOLDS.map(h => {
+                            const paid = Math.round(netMap[h.name].paid);
+                            const share = Math.round(netMap[h.name].share);
+                            const diff = paid - share;
+                            return `
+                                <div class="bg-white border border-stone-200 rounded-xl p-3.5 text-sm sm:text-base space-y-1">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-black text-stone-900">${h.name}</span>
+                                        <span class="text-xs text-stone-500">${h.desc}</span>
+                                    </div>
+                                    <div class="text-stone-600">應攤：$${share.toLocaleString()}</div>
+                                    <div class="font-black ${diff >= 0 ? 'text-emerald-700' : 'text-rose-700'}">
+                                        ${diff >= 0 ? `應收 +$${diff.toLocaleString()}` : `應補 -$${Math.abs(diff).toLocaleString()}`}
+                                    </div>
+                                </div>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        /* ==================== 6. 第 7 頁：給百合費用明細與已經繳費按鈕 ==================== */
         const BAIHE_FEES = [
             { name: '思婷', stay: 3900, diy: 1530, soda: 750,  rail: 855,  total: 7035 },
             { name: '子昕', stay: 3400, diy: 0,    soda: 500,  rail: 790,  total: 4690 },
@@ -478,7 +1153,139 @@
             { name: 'mir',  stay: 6900, diy: 1980, soda: 1000, rail: 1075, total: 10955 },
             { name: '阿左', stay: 7400, diy: 1530, soda: 1250, rail: 1425, total: 11605 }
         ];
-<!-- ... existing code ... -->
+
+        function getPaidStatusMap() {
+            try {
+                return JSON.parse(localStorage.getItem(PAID_STORAGE_KEY) || '{"百合":true}');
+            } catch { return { '百合': true }; }
+        }
+
+        window.toggleBaihePaid = function(name) {
+            const map = getPaidStatusMap();
+            map[name] = !map[name];
+            localStorage.setItem(PAID_STORAGE_KEY, JSON.stringify(map));
+            renderBaiheFees();
+            showToast(map[name] ? `✅ 已將「${name}」標記為已經繳費` : `⬜ 已取消「${name}」繳費標記`);
+        };
+
+        function renderBaiheFees() {
+            const paidMap = getPaidStatusMap();
+            const mobileContainer = document.getElementById('baihe-mobile-cards');
+            const desktopTbody = document.getElementById('baihe-desktop-tbody');
+            const progressEl = document.getElementById('baihe-payment-progress');
+
+            let paidCount = 0;
+            let paidAmount = 0;
+            BAIHE_FEES.forEach(item => {
+                if (paidMap[item.name]) {
+                    paidCount += 1;
+                    paidAmount += item.total;
+                }
+            });
+
+            if (progressEl) {
+                progressEl.innerHTML = `
+                    <div class="flex items-center justify-between font-black text-stone-900 mb-1.5">
+                        <span>📊 繳費確認進度：${paidCount} / ${BAIHE_FEES.length} 戶</span>
+                        <span class="text-emerald-700">$${paidAmount.toLocaleString()} / $72,625</span>
+                    </div>
+                    <div class="w-full h-3 bg-stone-100 rounded-full overflow-hidden border border-stone-200">
+                        <div class="h-full bg-emerald-600 transition-all duration-300" style="width: ${(paidCount / BAIHE_FEES.length) * 100}%"></div>
+                    </div>
+                `;
+            }
+
+            if (mobileContainer) {
+                mobileContainer.innerHTML = BAIHE_FEES.map(item => {
+                    const isPaid = !!paidMap[item.name];
+                    return `
+                        <div class="bg-white border ${isPaid ? 'border-emerald-300' : 'border-stone-200'} rounded-xl p-4 shadow-2xs space-y-3">
+                            <div class="flex items-center justify-between gap-2 border-b border-stone-100 pb-2.5">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-lg font-black text-stone-900">${item.name}</span>
+                                    ${item.isSelf ? '<span class="text-xs font-bold bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">主辦人</span>' : ''}
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-xs text-stone-500 block">應匯總計</span>
+                                    <span class="text-xl font-black text-amber-800">$${item.total.toLocaleString()}</span>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2 text-sm text-stone-700 bg-white">
+                                <div class="flex justify-between border border-stone-100 rounded-lg px-3 py-2">
+                                    <span class="text-stone-500">卓也住宿</span>
+                                    <span class="font-bold">$${item.stay.toLocaleString()}</span>
+                                </div>
+                                <div class="flex justify-between border border-stone-100 rounded-lg px-3 py-2">
+                                    <span class="text-stone-500">藍染 DIY</span>
+                                    <span class="font-bold">$${item.diy.toLocaleString()}</span>
+                                </div>
+                                <div class="flex justify-between border border-stone-100 rounded-lg px-3 py-2">
+                                    <span class="text-stone-500">彈珠汽水</span>
+                                    <span class="font-bold">$${item.soda.toLocaleString()}</span>
+                                </div>
+                                <div class="flex justify-between border border-stone-100 rounded-lg px-3 py-2">
+                                    <span class="text-stone-500">鐵道自行車</span>
+                                    <span class="font-bold">$${item.rail.toLocaleString()}</span>
+                                </div>
+                            </div>
+                            <button type="button" onclick="toggleBaihePaid('${item.name}')"
+                                    class="w-full py-3 px-4 rounded-xl text-base font-black transition active:scale-[0.99] flex items-center justify-center gap-1.5 border ${
+                                        isPaid
+                                            ? 'bg-emerald-600 hover:bg-emerald-700 text-white border-emerald-600 shadow-xs'
+                                            : 'bg-white hover:bg-stone-50 text-stone-700 border-stone-300'
+                                    }">
+                                ${isPaid ? '✅ 已經繳費' : '⬜ 標記已經繳費'}
+                            </button>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            if (desktopTbody) {
+                desktopTbody.innerHTML = BAIHE_FEES.map(item => {
+                    const isPaid = !!paidMap[item.name];
+                    return `
+                        <tr class="bg-white hover:bg-stone-50/80 transition">
+                            <td class="py-3 px-3 font-black text-stone-900">
+                                ${item.name}
+                                ${item.isSelf ? '<span class="ml-1 text-xs font-bold bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">主辦</span>' : ''}
+                            </td>
+                            <td class="py-3 px-3 text-right text-stone-700">$${item.stay.toLocaleString()}</td>
+                            <td class="py-3 px-3 text-right text-stone-700">$${item.diy.toLocaleString()}</td>
+                            <td class="py-3 px-3 text-right text-stone-700">$${item.soda.toLocaleString()}</td>
+                            <td class="py-3 px-3 text-right text-stone-700">$${item.rail.toLocaleString()}</td>
+                            <td class="py-3 px-3 text-right font-black text-amber-800 text-lg">$${item.total.toLocaleString()}</td>
+                            <td class="py-3 px-3 text-center">
+                                <button type="button" onclick="toggleBaihePaid('${item.name}')"
+                                        class="px-4 py-2 rounded-xl text-sm font-black transition active:scale-95 border ${
+                                            isPaid
+                                                ? 'bg-emerald-600 hover:bg-emerald-700 text-white border-emerald-600'
+                                                : 'bg-white hover:bg-stone-50 text-stone-700 border-stone-300'
+                                        }">
+                                    ${isPaid ? '✅ 已經繳費' : '⬜ 標記已繳費'}
+                                </button>
+                            </td>
+                        </tr>
+                    `;
+                }).join('');
+            }
+        }
+
+        window.copyBankAccount = function() {
+            const rawAccount = '28881008123456';
+            const tempInput = document.createElement('input');
+            tempInput.value = rawAccount;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('📋 已複製百合台新帳號：28881008123456');
+            } catch {
+                showToast('⚠️ 請手動複製帳號：2888-10-0812345-6');
+            }
+            document.body.removeChild(tempInput);
+        };
+
         /* ==================== 7. 初始化（兼容預覽視窗即時載入） ==================== */
         function initHandbook() {
             renderBottomNavigation();
