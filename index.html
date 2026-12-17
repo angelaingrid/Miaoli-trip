@@ -781,16 +781,22 @@
                     </div>
                     <button type="button" onclick="copyBankAccount()" id="copy-bank-btn"
                             class="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-stone-800 active:scale-[0.99] text-white text-base font-bold px-4 py-3 rounded-xl shadow-sm transition shrink-0">
-                        📋 複製百合轉帳帳號（812 Richart）
+                        📋 一鍵複製帳號：2888-10-0359945-1
                     </button>
                 </div>
 
                 <!-- 轉帳資訊與收款進度統計 -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-                    <div class="bg-white border border-stone-200 rounded-xl p-4 text-sm sm:text-base space-y-1">
-                        <div class="font-black text-stone-900">🏦 百合收款帳戶資訊：</div>
-                        <p class="text-stone-700">銀行代碼：<strong>812 台新銀行（Richart）</strong></p>
-                        <p class="text-stone-700">轉帳帳號：<strong id="bank-account-text" class="font-mono text-base sm:text-lg text-amber-800">2888-10-0812345-6</strong></p>
+                    <div class="bg-white border border-stone-200 rounded-xl p-4 text-sm sm:text-base space-y-1.5">
+                        <div class="font-black text-stone-900">🏦 百合收款帳戶資訊（Richart 數位一般帳戶）：</div>
+                        <p class="text-stone-700">銀行分行：<strong class="text-stone-900">台新銀行 (812)｜敦南分行 (0023)</strong></p>
+                        <p class="text-stone-700">轉帳帳號：<strong id="bank-account-text" class="font-mono text-base sm:text-lg text-amber-800">2888-10-0359945-1</strong></p>
+                        <div class="pt-1">
+                            <a href="https://mobile.richart.tw/TSDIB_RichartWeb/RC04/RC040300?token=8C03488E2B7A93B4DC6FB4D553667015" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-1.5 text-sm font-bold text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-200 px-3 py-1.5 rounded-lg transition">
+                                🔗 開啟 Richart 轉帳連結 ➔
+                            </a>
+                        </div>
                     </div>
                     <div id="baihe-payment-progress" class="bg-white border border-stone-200 rounded-xl p-4 text-sm sm:text-base flex flex-col justify-center"></div>
                 </div>
@@ -1272,18 +1278,21 @@
         }
 
         window.copyBankAccount = function() {
-            const rawAccount = '28881008123456';
-            const tempInput = document.createElement('input');
-            tempInput.value = rawAccount;
-            document.body.appendChild(tempInput);
-            tempInput.select();
+            const accountNumber = '28881003599451';
+            const textArea = document.createElement('textarea');
+            textArea.value = accountNumber;
+            textArea.style.position = 'fixed';
+            textArea.style.left = '-9999px';
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
             try {
                 document.execCommand('copy');
-                showToast('📋 已複製百合台新帳號：28881008123456');
-            } catch {
-                showToast('⚠️ 請手動複製帳號：2888-10-0812345-6');
+                showToast('✅ 已複製帳號：28881003599451（台新 812）');
+            } catch (err) {
+                showToast('⚠️ 複製失敗，請手動輸入：2888-10-0359945-1');
             }
-            document.body.removeChild(tempInput);
+            document.body.removeChild(textArea);
         };
 
         /* ==================== 7. 初始化（兼容預覽視窗即時載入） ==================== */
